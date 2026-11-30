@@ -31,6 +31,7 @@ FA/
 **Files for Submission**:
 - `FA/Final Assignment/churn_analysis_notebook.ipynb` - Analysis notebook with full EDA, model training, and results
 - `FA/Final Assignment/submission_package/Customer_Retention_Presentation.pptx` - Final 15-slide professional presentation
+- `FA/Final Assignment/submission_package/Customer_Churn_Prediction_Report.pdf` - Explanatory report with screenshots
 
 **Model Comparison**:
 | Model | ROC-AUC | Avg Precision |
